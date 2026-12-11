@@ -8,6 +8,7 @@ import ScrollToTop from './components/ScrollToTop.jsx'
 import TenCommitments from './components/TenCommitments.js'
 import { BrowserRouter, Routes, Route } from "react-router"
 import Kids from './components/Kids.jsx'
+import PrivacyPolicy from './components/privacy.js'
 
 createRoot(document.getElementById('root')).render(
   <BrowserRouter>
@@ -20,6 +21,7 @@ createRoot(document.getElementById('root')).render(
       <Route path='/resources' element={<Resources />} />
       <Route path='/commitments' element={<TenCommitments />} />
       <Route path='/kids' element={<Kids />} />
+      <Route path='/privacy-policy' element={<PrivacyPolicy />} />
     </Routes>
 
   </BrowserRouter>
